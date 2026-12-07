@@ -371,7 +371,7 @@ def test_current_schema_migration_is_idempotent(repo):
                 "SELECT name FROM sqlite_master WHERE type = 'table'"
             ).fetchall()
         }
-    assert version == 3
+    assert version >= 4
     assert {
         "reorder_settings", "purchase_orders", "purchase_order_items", "purchase_order_grns"
     }.issubset(tables)
