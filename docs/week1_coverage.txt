@@ -1,0 +1,215 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\user\Downloads\pharmacy_ms
+plugins: anyio-4.13.0, cov-7.1.0
+collected 65 items
+
+tests\test_branch_isolation.py ...                                       [  4%]
+tests\test_branch_migration.py .                                         [  6%]
+tests\test_branch_report_repository.py ........                          [ 18%]
+tests\test_branch_report_service.py .......                              [ 29%]
+tests\test_interaction_service.py .............                          [ 49%]
+tests\test_pharmacy_services.py ...........                              [ 66%]
+tests\test_reorder_services.py ................                          [ 90%]
+tests\test_transfer_workflow.py ......C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FE73E20>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FE73F10>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002017202C040>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002017202C220>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002017202C310>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002017202C400>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002017202C130>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002017202C6D0>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FE73A60>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1EE30>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+                                   [100%]
+
+============================== warnings summary ===============================
+..\..\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\user\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1CD60>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1CA90>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1CE50>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D120>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D210>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D300>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D3F0>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D4E0>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D5D0>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D6C0>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D7B0>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1D030>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1DA80>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1E200>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1E2F0>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1E5C0>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1E7A0>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1E980>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1EA70>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_reorder_services.py::test_purchase_orders_are_grouped_by_supplier_and_can_be_rendered
+  C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py:260: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002016FB1EC50>
+    def get(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.13.14-final-0 _______________
+
+Name                                       Stmts   Miss  Cover   Missing
+------------------------------------------------------------------------
+models\__init__.py                             5      0   100%
+models\branch.py                              12      0   100%
+models\branch_report.py                       16      0   100%
+models\expiry.py                               0      0   100%
+models\interaction.py                         31      0   100%
+models\interfaces.py                          13      3    77%   10, 14, 22
+models\invoice.py                             40      9    78%   23, 25, 46-49, 52, 55, 58
+models\medicine.py                           106     24    77%   40, 54, 64, 66, 72, 85, 89-93, 102, 108, 111, 121-122, 128, 132, 142-143, 151, 165-166, 170
+models\procurement.py                         38      7    82%   20-21, 38, 40, 42, 44, 46
+models\reorder.py                             43      0   100%
+models\transfer.py                            24      0   100%
+models\user.py                                50     15    70%   36-48, 51, 54, 68, 79
+repositories\__init__.py                       2      0   100%
+repositories\branch_migration.py              52      0   100%
+repositories\branch_report_repository.py      65      6    91%   31, 36, 39-40, 47, 64
+repositories\branch_repository.py             47     16    66%   39-47, 53-60, 66-68, 82-86
+repositories\database.py                     497    142    71%   354, 367, 420, 422, 451-493, 519-520, 526-531, 534-540, 543-544, 549, 553, 813, 834, 876, 890, 999-1048, 1057, 1069, 1156, 1168-1174, 1184-1185, 1200, 1230-1251, 1255-1272, 1282-1283, 1302, 1332, 1358-1366, 1401-1402, 1416-1426, 1442-1443, 1500, 1508, 1527, 1570, 1598-1619, 1641, 1690, 1739, 1743, 1753, 1767-1772, 1820-1821
+repositories\expiry_repository.py              0      0   100%
+repositories\interaction_repository.py        99      4    96%   22, 133, 156, 192
+repositories\transfer_repository.py           77     25    68%   49, 66, 76, 83, 153, 160-186
+services\__init__.py                           0      0   100%
+services\billing_service.py                  214     65    70%   27-31, 35, 40, 43, 50-63, 81, 84, 86, 117-121, 125, 138, 143, 192, 194, 206, 210, 259-284, 298, 300, 302, 304, 308-312, 319, 326, 328, 330, 345, 380, 400, 402, 404, 408-412
+services\branch_report_service.py             42      7    83%   31-36, 58
+services\branch_service.py                    48     26    46%   25-26, 33, 35, 45-47, 53-55, 58, 61-64, 67-80
+services\excel_service.py                    358    358     0%   9-541
+services\expiry_service.py                     0      0   100%
+services\interaction_service.py              127     14    89%   46, 68, 170-172, 217, 235, 245, 253, 255, 265, 275, 305, 308
+services\inventory_service.py                 77     36    53%   25-26, 33-34, 42-45, 48-49, 52-53, 58-63, 79, 93-103, 118-120, 129, 131, 135, 138-142, 153-158
+services\procurement_service.py              158     46    71%   23, 25-31, 34, 40-42, 60, 69, 76, 78, 80, 86, 88, 92, 100, 107, 118-125, 181-193, 203, 206, 225, 227, 229, 236-240, 247, 249, 256
+services\purchase_order_service.py           113     13    88%   45, 48, 58, 60, 62, 71, 75, 80, 102, 107, 109, 111, 204
+services\reorder_service.py                   88      5    94%   60, 125, 132, 134, 173
+services\sales_velocity_service.py            20      0   100%
+services\transfer_service.py                 176     52    70%   56-57, 67, 69, 76, 81, 84, 89-95, 133, 148-156, 170, 180, 199, 205-209, 215, 222-232, 252, 265-272, 283-291, 297, 299
+------------------------------------------------------------------------
+TOTAL                                       2638    873    67%
+====================== 65 passed, 21 warnings in 26.06s =======================
