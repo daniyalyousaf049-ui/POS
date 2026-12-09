@@ -19,19 +19,32 @@ def reporting_database(tmp_path):
     database = Database(tmp_path / "branch-report.sqlite3", import_legacy=False)
     with closing(database.connect()) as connection:
         connection.execute(
-            "CREATE TABLE branches (branch_id INTEGER PRIMARY KEY, code TEXT UNIQUE, name TEXT)"
+            "CREATE TABLE IF NOT EXISTS branches "
+            "(branch_id INTEGER PRIMARY KEY, code TEXT UNIQUE, name TEXT)"
         )
-        connection.execute("ALTER TABLE users ADD COLUMN branch_id INTEGER")
-        for table in ("batches", "sales_invoices", "shifts", "purchase_invoices"):
-            connection.execute(
-                f"ALTER TABLE {table} ADD COLUMN branch_id INTEGER NOT NULL DEFAULT 1"
-            )
+        for table, declaration in (
+            ("users", "INTEGER"),
+            ("batches", "INTEGER NOT NULL DEFAULT 1"),
+            ("sales_invoices", "INTEGER NOT NULL DEFAULT 1"),
+            ("shifts", "INTEGER NOT NULL DEFAULT 1"),
+            ("purchase_invoices", "INTEGER NOT NULL DEFAULT 1"),
+        ):
+            columns = {
+                row[1] for row in connection.execute(f"PRAGMA table_info({table})")
+            }
+            if "branch_id" not in columns:
+                connection.execute(
+                    f"ALTER TABLE {table} ADD COLUMN branch_id {declaration}"
+                )
         connection.executemany(
-            "INSERT INTO branches (branch_id, code, name) VALUES (?, ?, ?)",
+            "INSERT OR IGNORE INTO branches (branch_id, code, name) VALUES (?, ?, ?)",
             [(1, "NORTH", "North"), (2, "SOUTH", "South")],
         )
+        connection.execute(
+            "UPDATE branches SET code = 'NORTH', name = 'North' WHERE branch_id = 1"
+        )
         connection.executemany(
-            "INSERT INTO users (user_id, username, password_hash, role, branch_id) "
+            "INSERT OR IGNORE INTO users (user_id, username, password_hash, role, branch_id) "
             "VALUES (?, ?, ?, ?, ?)",
             [
                 ("admin", "admin", "unused", "Admin", None),
@@ -39,7 +52,7 @@ def reporting_database(tmp_path):
             ],
         )
         connection.executemany(
-            "INSERT INTO medicines (med_id, name, reorder_level) VALUES (?, ?, ?)",
+            "INSERT OR IGNORE INTO medicines (med_id, name, reorder_level) VALUES (?, ?, ?)",
             [("MED-A", "Medicine A", 5), ("MED-B", "Medicine B", 0)],
         )
         connection.commit()
@@ -51,7 +64,7 @@ def _add_batch(
 ):
     with closing(database.connect()) as connection:
         connection.execute(
-            "INSERT INTO batches (batch_id, med_id, batch_no, expiry_date, stock_base_units, "
+            "INSERT OR IGNORE INTO batches (batch_id, med_id, batch_no, expiry_date, stock_base_units, "
             "trade_price_paisa, retail_price_paisa, branch_id, bonus_base_units_remaining) "
             "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
             (
